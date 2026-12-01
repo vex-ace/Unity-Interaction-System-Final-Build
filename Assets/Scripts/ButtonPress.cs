@@ -3,11 +3,11 @@ using TMPro;
 
 public class ButtonPress : MonoBehaviour
 {
-    [SerializeField] TMP_Text scoreText;
+        [SerializeField] TMP_Text scoreText;
     [SerializeField] AudioSource tomasAudio;     // drag Tomás here
     [SerializeField] Transform tomasVisual;      // drag Tomás (or his model) here
-    [SerializeField] int score = 0;
-
+    static int score = 0;
+    
     bool alreadyTriggered;
     bool tomasFlipped;   // tracks whether Tomás is currently rotated
 
